@@ -1,0 +1,43 @@
+# Local secrets and credentials
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+id_ecdsa
+id_dsa
+.ssh/
+secrets/
+*.vault-password
+.vault_pass
+
+# Terraform local state and sensitive variable files
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+!*.example.tfvars
+!*.example.tfvars.json
+*.tfplan
+crash.log
+crash.*.log
+
+# Local-only configuration and diagnostics
+private/
+*.local
+*.log
+kubeconfig
+kubeconfig.yaml
+kubeconfig.yml
+
+# Python and editor artifacts
+__pycache__/
+.venv/
+*.py[cod]
+.DS_Store
