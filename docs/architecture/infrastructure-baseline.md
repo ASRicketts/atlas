@@ -47,11 +47,13 @@ I documented those findings separately in the
 The Proxmox host has a static IP and uses a Linux bridge
 to connect to the rest of my network.
 
+Public documentation uses RFC 5737 example addresses in place of actual LAN addresses. These are illustrative, not deployment settings.
+
 | Setting | Value |
 |---|---|
-| Host IP | 192.168.1.223/24 |
-| Gateway | 192.168.1.1 |
-| Subnet | 192.168.1.0/24 |
+| Host IP | 192.0.2.223/24 |
+| Gateway | 192.0.2.1 |
+| Subnet | 192.0.2.0/24 |
 | Bridge | vmbr0 |
 | Physical interface | nic1 |
 | STP | Disabled |
